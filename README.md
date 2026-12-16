@@ -9,7 +9,7 @@
 * **Section:** Data Science (A)
 * **Course:** Data Structures and Algorithms (Post-Midterm Assignment 3)
 * **Department:** Department of Information Technology, University of Haripur
-* **Repository URL:** https://github.com
+* **Repository URL:** https://github.com/abhazard9-svg/DSA-Assignment-3-F24-0935.git
 
 ---
 
